@@ -1,5 +1,39 @@
 export default function ProjectMockup({ project }) {
-  const { mockupType, accent } = project;
+  const { mockupType, accent, image, title, slug } = project;
+
+  if (image) {
+    return (
+      <div className="framed-shot-stage" style={{ '--shot-accent': accent }}>
+        <div className="framed-shot-grid" aria-hidden="true" />
+        <div className="framed-shot-glow" aria-hidden="true" />
+        <div className="framed-shot-browser">
+          <div className="framed-shot-chrome" aria-hidden="true">
+            <div className="mockup-dots">
+              <span />
+              <span />
+              <span />
+            </div>
+            <span className="framed-shot-url">{slug}.app</span>
+            <span className="framed-shot-live">● LIVE UI</span>
+          </div>
+          <div className="framed-shot-viewport">
+            <img
+              src={image}
+              alt={title}
+              loading="lazy"
+              decoding="async"
+              draggable={false}
+              className="framed-shot-img"
+            />
+          </div>
+        </div>
+        <div className="framed-shot-floating-tag" aria-hidden="true">
+          <span className="framed-shot-tag-dot" />
+          <span>{project.techStack?.slice(0, 3).join(' · ')}</span>
+        </div>
+      </div>
+    );
+  }
 
   if (mockupType === 'trace') {
     return (

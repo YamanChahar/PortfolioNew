@@ -12,7 +12,7 @@ export default function ProjectCard({ project, index = 0, onCursorEnter, onCurso
     const rect = e.currentTarget.getBoundingClientRect();
     const nx = (e.clientX - rect.left) / rect.width - 0.5;
     const ny = (e.clientY - rect.top) / rect.height - 0.5;
-    setParallax({ x: nx * 10, y: ny * 8 });
+    setParallax({ x: nx * 6, y: ny * 5 });
   };
 
   const handleMouseLeave = () => {

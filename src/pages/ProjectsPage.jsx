@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import { projects } from '../data/projects';
 import ProjectCard from '../components/ProjectCard';
 import SectionShell from '../components/SectionShell';
-import ContactSection from '../components/ContactSection';
 
 export default function ProjectsPage({ onCursorEnter, onCursorLeave }) {
   useEffect(() => {
@@ -17,10 +16,11 @@ export default function ProjectsPage({ onCursorEnter, onCursorLeave }) {
             Engineering &amp; Craft
           </h1>
           <div className="works-grid">
-            {projects.map((project) => (
+            {projects.map((project, index) => (
               <ProjectCard
                 key={project.slug}
                 project={project}
+                index={index}
                 onCursorEnter={onCursorEnter}
                 onCursorLeave={onCursorLeave}
               />
@@ -28,7 +28,6 @@ export default function ProjectsPage({ onCursorEnter, onCursorLeave }) {
           </div>
         </SectionShell>
       </section>
-      <ContactSection />
     </main>
   );
 }

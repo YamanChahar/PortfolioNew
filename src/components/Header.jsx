@@ -78,8 +78,8 @@ export default function Header() {
             </a>
             <a
               href={profile.links.resume}
-              target={profile.links.resume.startsWith('http') ? '_blank' : undefined}
-              rel={profile.links.resume.startsWith('http') ? 'noopener noreferrer' : undefined}
+              target="_blank"
+              rel="noopener noreferrer"
               className="nav-text"
             >
               RESUME
@@ -114,8 +114,8 @@ export default function Header() {
           </a>
           <a
             href={profile.links.resume}
-            target={profile.links.resume.startsWith('http') ? '_blank' : undefined}
-            rel={profile.links.resume.startsWith('http') ? 'noopener noreferrer' : undefined}
+            target="_blank"
+            rel="noopener noreferrer"
             className="nav-text"
           >
             RESUME

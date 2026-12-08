@@ -15,8 +15,8 @@ export default function Footer() {
           <div className="footer-socials">
             <a
               href={profile.links.resume}
-              target={profile.links.resume.startsWith('http') ? '_blank' : undefined}
-              rel={profile.links.resume.startsWith('http') ? 'noopener noreferrer' : undefined}
+              target="_blank"
+              rel="noopener noreferrer"
               className="footer-label-link"
             >
               RESUME

@@ -120,7 +120,8 @@ img {
   .hero-subtitle,
   .hero-sparkle,
   .hero-scroll-line,
-  .about-portrait-img {
+  .about-portrait-img,
+  .hanging-assembly {
     animation: none !important;
     transition: none !important;
     opacity: 1 !important;

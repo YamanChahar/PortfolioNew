@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom';
 import Hero from '../components/Hero';
 import WorksSection from '../components/WorksSection';
 import AboutSection from '../components/AboutSection';
-import ContactSection from '../components/ContactSection';
+import HangingIdCard from '../components/HangingIdCard';
 
 export default function HomePage({ onCursorEnter, onCursorLeave }) {
   const { hash } = useLocation();
@@ -19,10 +19,15 @@ export default function HomePage({ onCursorEnter, onCursorLeave }) {
 
   return (
     <main>
-      <Hero />
-      <WorksSection onCursorEnter={onCursorEnter} onCursorLeave={onCursorLeave} />
+      <div className="home-hanging-stage">
+        <div className="stage-plus-grid" aria-hidden="true" />
+        <HangingIdCard />
+        <div className="stage-sections">
+          <Hero />
+          <WorksSection onCursorEnter={onCursorEnter} onCursorLeave={onCursorLeave} />
+        </div>
+      </div>
       <AboutSection />
-      <ContactSection />
     </main>
   );
 }
