@@ -266,10 +266,6 @@ export default function Hero() {
               </Link>
             ))}
           </div>
-
-          <div className="hero-scroll-cue" aria-hidden="true">
-            <span className="hero-scroll-line" />
-          </div>
         </div>
       </SectionShell>
     </section>
