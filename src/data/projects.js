@@ -2,7 +2,6 @@ import medistockPreview from '../assets/medistock-preview.png';
 import movieExplorerPreview from '../assets/movie-explorer-preview.jpg';
 
 // Featured and archive projects for Yaman Chahar.
-// Replace liveUrl / repoUrl placeholders with your deployed URLs when ready.
 
 export const projects = [
   {
@@ -71,48 +70,6 @@ export const projects = [
     liveUrl: 'https://movie-app-topaz-two.vercel.app/',
   },
   {
-    slug: 'pulsedocs-studio',
-    title: 'PulseDocs — Collaborative Markdown Workspace',
-    role: 'Frontend Architecture, Real-Time Sync',
-    year: '2025',
-    featured: true,
-    accent: '#a7c7ff',
-    mockupType: 'pulsedocs',
-    summary:
-      'Distraction-free collaborative documentation studio with live multi-user editing, command palette navigation, and version snapshots.',
-    overview:
-      'Built for engineering teams that prefer keyboard-first markdown workflows with instant search, structured outlines, and clean dark-mode typography.',
-    highlights: [
-      'Optimistic UI updates with WebSocket state synchronization.',
-      'Command palette (Ctrl/Cmd + K) for instant document switching.',
-      'Clean semantic HTML/Markdown export with syntax-highlighted code blocks.',
-    ],
-    techStack: ['React.js', 'JavaScript', 'Socket.IO', 'Node.js', 'Express.js'],
-    repoUrl: 'https://github.com/YamanChahar',
-    liveUrl: 'https://pulsedocs-demo.vercel.app',
-  },
-  {
-    slug: 'edgegate-proxy',
-    title: 'EdgeGate — API Gateway & Rate Limiter',
-    role: 'Systems & Backend Engineering',
-    year: '2025',
-    featured: true,
-    accent: '#c5b8ff',
-    mockupType: 'edgegate',
-    summary:
-      'Lightweight reverse proxy and token-bucket rate limiter with configurable route quotas and live request telemetry.',
-    overview:
-      'Engineered an API gateway layer that protects upstream microservices from traffic bursts while exposing latency percentiles and quota utilization.',
-    highlights: [
-      'Sliding-window and token-bucket rate limiting backed by atomic counters.',
-      'Structured JSON request logging with p50/p95/p99 latency tracking.',
-      'Containerized local benchmarking setup with Docker.',
-    ],
-    techStack: ['Node.js', 'Express.js', 'Docker', 'REST APIs'],
-    repoUrl: 'https://github.com/YamanChahar',
-    liveUrl: 'https://edgegate-demo.onrender.com',
-  },
-  {
     slug: 'campus-os',
     title: 'Cultural Fest & Campus Web Platform',
     role: 'Frontend Developer, Responsive UI/UX',
@@ -132,26 +89,5 @@ export const projects = [
     techStack: ['HTML5', 'CSS3', 'JavaScript', 'Figma', 'Responsive UI'],
     repoUrl: 'https://github.com/YamanChahar',
     liveUrl: 'https://cultural-fest-demo.vercel.app',
-  },
-  {
-    slug: 'aether-ui-kit',
-    title: 'AetherUI — Accessible Component Library',
-    role: 'Frontend Engineering, Design Systems',
-    year: '2024',
-    featured: true,
-    accent: '#9ee6ff',
-    mockupType: 'aetherui',
-    summary:
-      'Zero-bloat React UI primitive library featuring WAI-ARIA keyboard support and CSS custom property tokens.',
-    overview:
-      'Authored a reusable component kit focused on focus management, predictable state primitives, and consistent dark/light theme tokens.',
-    highlights: [
-      'Full keyboard navigation and ARIA roles for dialogs, menus, and tabs.',
-      'Tree-shakeable ESM build powered by Vite.',
-      'Zero external runtime dependencies.',
-    ],
-    techStack: ['React.js', 'Vite', 'CSS Tokens', 'ARIA'],
-    repoUrl: 'https://github.com/YamanChahar',
-    liveUrl: 'https://aether-ui-demo.vercel.app',
   },
 ];

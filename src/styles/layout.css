@@ -716,17 +716,9 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 20px;
-  padding-bottom: 150px;
+  padding-bottom: 120px;
   text-decoration: none;
   cursor: pointer;
-}
-
-.works-grid--home .project-card:first-child {
-  grid-column: 1 / -1;
-}
-
-.works-grid--home .project-card:first-child .project-card-media {
-  aspect-ratio: 16 / 8.5;
 }
 
 .project-card-media {

@@ -26,8 +26,6 @@ const TRAIL_POOL = [
   { slug: 'movie-explorer', rotate: -5.5, scale: 0.96, arcSign: -1 },
   { slug: 'medistock', rotate: 4.5, scale: 0.91, arcSign: 1 },
   { slug: 'agriyield', rotate: -3, scale: 0.94, arcSign: -1 },
-  { slug: 'pulsedocs-studio', rotate: 5.5, scale: 0.89, arcSign: 1 },
-  { slug: 'edgegate-proxy', rotate: -4, scale: 0.92, arcSign: -1 },
   { slug: 'campus-os', rotate: 3.5, scale: 0.9, arcSign: 1 },
 ];
 
