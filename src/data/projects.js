@@ -71,23 +71,24 @@ export const projects = [
   },
   {
     slug: 'campus-os',
-    title: 'Cultural Fest & Campus Web Platform',
-    role: 'Frontend Developer, Responsive UI/UX',
+    title: 'Cultural Fest',
+    role: 'Frontend Developer · Contributed to anugoonj.com',
     year: '2025',
     featured: true,
     accent: '#f5b8d5',
     mockupType: 'campusos',
+    hideMedia: true,
     summary:
-      'Responsive, accessible web platform for the Annual Cultural Fest built in HTML5, CSS3, and JavaScript from Figma UI/UX designs.',
+      'Contributed to the official Annual Cultural Fest website (anugoonj.com), building responsive, accessible web pages and modular UI components from Figma designs.',
     overview:
-      'Collaborated with a cross-functional team to convert Figma UI/UX designs into modular frontend components with full mobile responsiveness and cross-browser consistency.',
+      'Collaborated with a cross-functional team on anugoonj.com, the official web platform for GGSIPU’s annual cultural fest, converting Figma UI/UX designs into modular HTML5, CSS3, and JavaScript components with full mobile responsiveness and cross-browser consistency.',
     highlights: [
-      'Translated Figma UI/UX specs into clean, modular frontend components.',
-      'Ensured complete mobile responsiveness and cross-browser consistency.',
-      'Followed semantic HTML5 and accessibility best practices.',
+      'Contributed to anugoonj.com with responsive event, schedule, and landing page sections.',
+      'Converted Figma UI/UX designs into clean, modular HTML5, CSS3, and JavaScript components.',
+      'Ensured complete mobile responsiveness, semantic accessibility, and cross-browser consistency.',
     ],
     techStack: ['HTML5', 'CSS3', 'JavaScript', 'Figma', 'Responsive UI'],
     repoUrl: 'https://github.com/YamanChahar',
-    liveUrl: 'https://cultural-fest-demo.vercel.app',
+    liveUrl: 'https://anugoonj.com/',
   },
 ];

@@ -693,6 +693,35 @@
   cursor: pointer;
 }
 
+.works-grid--home .project-card:first-child {
+  grid-column: 1 / -1;
+}
+
+.works-grid--home .project-card:first-child .project-card-media {
+  aspect-ratio: 16 / 8.5;
+}
+
+.project-card--text-only {
+  grid-column: 1 / -1;
+  padding: 36px 0;
+  margin-bottom: 72px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: border-color 0.35s ease;
+}
+
+.project-card--text-only:hover {
+  border-color: rgba(255, 217, 142, 0.35);
+}
+
+.project-card-summary {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6em;
+  color: var(--text-muted);
+  max-width: 760px;
+}
+
 .project-card-media {
   width: 100%;
   aspect-ratio: 16 / 10;

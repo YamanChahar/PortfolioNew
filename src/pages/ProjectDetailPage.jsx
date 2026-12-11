@@ -39,9 +39,11 @@ export default function ProjectDetailPage() {
         </h1>
         <p className="about-bio" style={{ marginBottom: '36px' }}>{project.summary}</p>
 
-        <div className="project-card-media" style={{ marginBottom: '12px' }}>
-          <ProjectMockup project={project} />
-        </div>
+        {!project.hideMedia && (
+          <div className="project-card-media" style={{ marginBottom: '12px' }}>
+            <ProjectMockup project={project} />
+          </div>
+        )}
 
         <div className="detail-meta-grid">
           <div>

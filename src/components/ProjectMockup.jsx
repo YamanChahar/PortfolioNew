@@ -264,23 +264,23 @@ export default function ProjectMockup({ project }) {
       <div className="mockup-shell" style={{ '--mockup-accent': accent }}>
         <div className="mockup-topbar">
           <div className="mockup-dots"><span /><span /><span /></div>
-          <span className="mockup-badge-title">CAMPUSOS // B.TECH CSE</span>
-          <span className="mockup-status-pill">SEMESTER VI</span>
+          <span className="mockup-badge-title">ANUGOONJ // CULTURAL FEST</span>
+          <span className="mockup-status-pill mockup-status-pill--live">ANUGOONJ.COM</span>
         </div>
         <div className="mockup-panel" style={{ flex: 1 }}>
-          <span className="mockup-kicker">TODAY&apos;S SCHEDULE &amp; LABS</span>
+          <span className="mockup-kicker">CONTRIBUTED MODULES &amp; PAGES</span>
           <div className="mockup-list" style={{ marginTop: '8px' }}>
             <div className="mockup-list-row">
-              <span>CS601 · Distributed Systems</span>
-              <span className="mockup-pill mockup-pill--ok">09:30 AM</span>
+              <span>Main Stage &amp; Event Schedule</span>
+              <span className="mockup-pill mockup-pill--ok">Responsive</span>
             </div>
             <div className="mockup-list-row">
-              <span>CS604 · Compiler Design Lab</span>
-              <span className="mockup-pill">11:15 AM</span>
+              <span>Figma UI to Modular Components</span>
+              <span className="mockup-pill">HTML5 · CSS3</span>
             </div>
             <div className="mockup-list-row">
-              <span>OS Kernel Assignment #3</span>
-              <span className="mockup-pill mockup-pill--warn">Due Friday</span>
+              <span>Cross-Browser &amp; Accessible Layout</span>
+              <span className="mockup-pill mockup-pill--warn">Live</span>
             </div>
           </div>
         </div>

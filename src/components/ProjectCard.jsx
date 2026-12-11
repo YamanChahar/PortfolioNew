@@ -24,23 +24,25 @@ export default function ProjectCard({ project, index = 0, onCursorEnter, onCurso
     <Link
       ref={ref}
       to={`/projects/${project.slug}`}
-      className={`project-card reveal ${isVisible ? 'is-visible' : ''}`}
+      className={`project-card ${project.hideMedia ? 'project-card--text-only' : ''} reveal ${isVisible ? 'is-visible' : ''}`}
       style={{ transitionDelay: `${Math.min(index * 70, 280)}ms` }}
       data-cursor="project"
       onMouseEnter={onCursorEnter}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      <div className="project-card-media">
-        <div
-          className="project-card-visual"
-          style={{
-            transform: `translate3d(${parallax.x}px, ${parallax.y}px, 0)`,
-          }}
-        >
-          <ProjectMockup project={project} />
+      {!project.hideMedia && (
+        <div className="project-card-media">
+          <div
+            className="project-card-visual"
+            style={{
+              transform: `translate3d(${parallax.x}px, ${parallax.y}px, 0)`,
+            }}
+          >
+            <ProjectMockup project={project} />
+          </div>
         </div>
-      </div>
+      )}
       <div className="project-card-info">
         <div className="project-card-header">
           <h4 className="project-card-title">{project.title}</h4>
@@ -49,6 +51,7 @@ export default function ProjectCard({ project, index = 0, onCursorEnter, onCurso
           </span>
         </div>
         <p className="project-card-role">{project.role}</p>
+        {project.hideMedia && <p className="project-card-summary">{project.summary}</p>}
       </div>
     </Link>
   );
